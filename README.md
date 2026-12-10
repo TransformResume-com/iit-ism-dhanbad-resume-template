@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-ism-dhanbad-resume-template?ref=github)
 
-![IIT(ISM) Dhanbad Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc66-88c5-7290-a8ef-cb8cf991c540/1796189174084.webp)
+![IIT(ISM) Dhanbad Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc66-88c5-7290-a8ef-cb8cf991c540/1796189174084.webp)
 
 [Download the sample PDF](iit-ism-dhanbad-resume-template.pdf)
 
